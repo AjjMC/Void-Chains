@@ -12,6 +12,7 @@ execute if score #sandbox map.global matches 0 if entity @e[type=minecraft:marke
 execute if score #sandbox map.global matches 0 if entity @e[type=minecraft:marker,tag=map.blue_anchor] if entity @a[team=map.red] unless entity @a[team=map.blue] run return run function map:game/outcome/red_team_win
 
 execute as @e[type=minecraft:arrow] at @s run function map:game/entity/arrow
+execute as @e[type=minecraft:block_display,tag=map.anchor_display] at @s run function map:game/entity/anchor_display
 execute as @e[type=minecraft:creeper] at @s run function map:game/entity/creeper
 execute as @e[type=minecraft:endermite] at @s run function map:game/entity/endermite
 execute as @e[type=minecraft:item,tag=map.powerup] at @s run function map:game/entity/powerup

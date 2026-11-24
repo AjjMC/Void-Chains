@@ -6,6 +6,7 @@ fill ~ ~1 ~ ~ ~65 ~ minecraft:air destroy
 particle minecraft:dust_pillar{block_state:{id:"minecraft:red_concrete"}} ~ ~ ~ 1 0 1 0 100 force
 playsound minecraft:block.respawn_anchor.deplete master @a
 
+kill @n[type=minecraft:block_display,tag=map.anchor_display]
 kill @s
 
 schedule function map:game/anchor/stability/main 1t
