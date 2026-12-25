@@ -6,16 +6,6 @@
 >
 > **For any queries, please use the issues section.**
 
-> **FEATURED BY MOJANG**
->
-> **[Java Realms Release](https://www.minecraft.net/en-us/article/new-on-java-realms-survival-the-remix)**
->
-> **Published on Java Realms in April, 2025.**
-
-<p align = "center">
-  <img src="repo/general/thumbnail.png" width="100%">
-</p>
-
 ## Overview
 
 Void Chains is a PvP minigame that brings together aspects from several game modes, including KOTH and Spleef. The two competing teams battle in an arena consisting of Anchors and Bridges, suspended over the void.
