@@ -6,6 +6,10 @@
 >
 > **For any queries, please use the issues section.**
 
+<p align = "center">
+  <img src="thumbnail.png" width="100%">
+</p>
+
 ## Overview
 
 Void Chains is a PvP minigame that brings together aspects from several game modes, including KOTH and Spleef. The two competing teams battle in an arena consisting of Anchors and Bridges, suspended over the void.
